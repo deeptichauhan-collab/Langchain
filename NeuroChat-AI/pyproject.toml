@@ -1,0 +1,24 @@
+[project]
+name = "neurochat-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Deepti Chauhan", email = "deeptichauhan399@.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-core>=1.9.8",
+    "langchain-groq>=1.2.1",
+    "langchain-tavily>=0.2.18",
+    "streamlit>=1.69.0",
+    "wikipedia>=1.4.0",
+]
+
+[project.scripts]
+neurochat-ai = "neurochat_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
